@@ -1,22 +1,22 @@
 {
   "username": "Digvijay1008",
-  "generated_at": "2026-12-12T22:12:16Z",
+  "generated_at": "2026-12-13T21:38:28Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 332,
+  "total_contributions": 328,
   "active_days": 158,
   "avg_per_active_day": 2.1,
   "current_streak": {
-    "length": 147,
+    "length": 148,
     "start": "2026-07-18",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "longest_streak": {
-    "length": 147,
+    "length": 148,
     "start": "2026-07-18",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "best_day": {
     "date": "2026-09-13",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 5
+      "total": 0
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 18
+      "total": 19
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 5
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 0
     }
   ]
